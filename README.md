@@ -7,7 +7,7 @@
 
 *Code. Create. Innovate.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-E8B4C8?style=for-the-badge&logo=linkedin&logoColor=black)](https://www.linkedin.com/in/nayaplayhous3/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-E8B4C8?style=for-the-badge&logo=linkedin&logoColor=black)](https://www.linkedin.com/in/anayaefferson/)
 [![Email](https://img.shields.io/badge/Email-F5E6D3?style=for-the-badge&logo=gmail&logoColor=black)](mailto:nayascodehous3@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-30252B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nayascodehous3)
 
@@ -56,14 +56,32 @@ I enjoy building applications, debugging software, improving user experiences, a
 ---
 
 ## ♡ Featured Projects
+| Project | Description | Technologies |
+| [MODE.](https://github.com/Nayascodehous3/MODE-Fashion-Inventory) | Full-stack fashion inventory management system with inventory analytics, restock reminders, and 17 passing automated tests. | Python, Flask, PostgreSQL, JavaScript |
+| [Hyperflow](https://github.com/Nayascodehous3/Hyperflow-Portfolio) | AI-assisted machine learning workflow optimization, collaborative debugging, and performance monitoring. | React, TypeScript, Python |
+| [Turing Machine Simulator](https://github.com/Nayascodehous3/java-turing-machine-simulator) | Interactive computational simulator with 47 passing automated tests. | Java, JUnit |
+| [StageSync](https://github.com/Nayascodehous3/TheaterProductionSystem) | Theater production management system with scheduling, authentication, and database integration. | PHP, MySQL, JavaScript |
+| [MindSpace](https://github.com/Nayascodehous3/AI-Counseling-Capstone) | Collaborative educational multi-agent AI wellness prototype with 25 passing automated tests. | Python, FastAPI, Gemini, SQLite |
+| [DONR](https://github.com/Nayascodehous3/DONR-Portfolio) | Volunteer and donation management platform featuring role-based dashboards and donation tracking. | Python, Flask, MySQL |
 
-| Project | Description |
-|---|---|
-| [Hyperflow Portfolio](https://github.com/Nayascodehous3/Hyperflow-Portfolio) | Software development portfolio |
-| [Theater Production System](https://github.com/Nayascodehous3/TheaterProductionSystem) | Database-driven theater management application |
-| MODE | Full-stack fashion inventory management system |
-| DONR | Collaborative nonprofit management platform |
-| Turing Machine Simulator | Java simulator with automated testing |
+## Technical Highlights
+
+- 6 featured software engineering projects
+- 89 documented passing automated tests across three projects
+- Full-stack application development
+- REST API development and integration
+- Relational database engineering
+- Software quality assurance and debugging
+- AI and machine learning integration
+- Collaborative software development
+
+## Career Interests
+
+- Fashion Technology
+- Software Quality Assurance
+- Application Support Engineering
+- Software Engineering
+- Technical Product Management
 
 ---
 
